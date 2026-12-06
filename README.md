@@ -1,6 +1,6 @@
 # Hi, I'm Tahany Emad 👋
 
-**Backend-focused full-stack developer** · Final-year Computer Science student at Zagazig University (GPA 3.9/4.0, graduating July 2027) ·
+**Backend-focused full-stack developer** · Final-year Computer Science student at Zagazig University·
 
 
 ---
